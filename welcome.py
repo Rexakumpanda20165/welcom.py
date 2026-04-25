@@ -1,0 +1,8 @@
+print ("hello world")
+print (4)
+print ("\nakum \n")
+print ("i love coding")
+print ("\nmy age is", 10 , "years old\n") 
+print ("i am a student in dps vasant vihar")
+print ("my hobby is playing football , chess , making games")
+print (" my favorite subject is EVS")
